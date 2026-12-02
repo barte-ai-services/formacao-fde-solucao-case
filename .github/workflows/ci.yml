@@ -26,3 +26,8 @@ jobs:
       - run: make check
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  handbook:
+    uses: barte-ai-services/.github/.github/workflows/handbook-check.yml@main
+    permissions:
+      contents: read
